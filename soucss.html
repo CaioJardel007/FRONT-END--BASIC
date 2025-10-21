@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O que é o css?</title>
+    <link rel="stylesheet" href="estilos/cssstyle.css">
+    <link rel="shortcut icon" href="imagens/css.ico" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <h1>Conheça um pouco sobre o CSS</h1>
+    </header>
+    <section>
+        <article>
+            <img src="imagens/css-png.png" alt="imagem-css">
+            <h2>O que é CSS?</h2>
+            <p>CSS, que significa Cascading Style Sheets, é uma linguagem utilizada para definir a apresentação visual dos elementos em uma página web. Ela permite que o conteúdo, criado com HTML, seja exibido de forma estilizada, controlando aspectos como núcleos, fontes, tamanhos e disposição dos elementos.</p>
+            <p>Dessa forma, o HTML fornece uma estrutura base e o conteúdo da página, enquanto o CSS cuida do seu design e layout. Essa separação facilita a organização do código e a manutenção do site, pois as alterações visuais podem ser feitas independentemente do conteúdo, garantindo flexibilidade e clareza no desenvolvimento web. Essa divisão entre conteúdo e estilo é fundamental para criar páginas visuais e funcionais, mantendo o HTML focado no significado e semântica do texto e mídia.</p>
+            <h2>História do CSS</h2>
+            <p>O CSS (Cascading Style Sheets) foi criado em meados da década de 1990 por <a href="https://pt.wikipedia.org/wiki/H%C3%A5kon_Wium_Lie">Håkon Wium Lie</a>, que apresentou sua proposta em 1994 enquanto trabalhava no CERN. Naquela época, o HTML ainda não possuía recursos suficientes para estilizar páginas, o que dificultava o desenvolvimento e manutenção visual dos sites. A ideia principal do CSS foi permitir a separação do conteúdo estrutural, feito pelo HTML, da parte visual da página, facilitando o design e a organização dos elementos.</p>
+            <p>O padrão CSS1 foi oficializado pelo W3C em 1996. Posteriormente, as versões CSS2 e CSS3 trouxeram avanços significativos, como novos métodos de layout, animações e responsividade. Desde então, o CSS tem sido uma ferramenta fundamental para criar páginas web visualmente atraentes e funcionais, evoluindo para atender às complexas necessidades do desenvolvimento moderno.</p>
+            <h2>Como o CSS funciona?</h2>
+            <p>O CSS funciona aplicando estilos visuais aos elementos das páginas da web que foram criadas com HTML. Basicamente, ele funciona através de regras que selecionam os elementos HTML e determinam como eles devem ser exibidos, como cor, tamanho, posicionamento e fonte. Essas regras são organizadas em seletores e declarações, que o navegador interpreta para mudar a aparência da página. Por exemplo, é possível deixar um título maior ou alterar o cor do texto de um parágrafo com poucas linhas de código CSS. </p>
+            <p>Além disso, o CSS possibilita criar interações visuais, como quando o cursor passa sobre um botão (efeito hover) ou a exibição de janelas flutuantes (modais). Tudo isso é feito separando claramente o conteúdo da apresentação, o que torna o desenvolvimento mais claro e flexível. O CSS também ajuda a garantir uma visualização consistente em diferentes dispositivos, como celulares e desktops, com layouts responsivos e adaptáveis.</p>
+            <h2>Exemplos básicos:</h2>
+            <p>Define a fonte, cor de fundo e margem do corpo da página: <pre>
+                <code>body &#123;
+                font-family: Arial, sans-serif;  
+                background-color: #f0f0f0;   
+                margin: 20px;   
+            &#125;</code>
+            </pre></p>
+            <p>Define cor, espaçamento entre linhas e tamanho da fonte para parágrafos: <pre>
+               <code> p &#123;
+        color: #555555;                
+        line-height: 1.6;              
+        font-size: 16px;                             
+     &#125; 
+            </code></pre></p>
+            <p>Efeito ao passar o mouse: escurece o fundo do botão: <pre>
+            <code>button:hover &#123;
+                            background-color: #0056b3;    
+                          &#125;
+
+            </code>
+            </pre></p>
+            <h2>Quais são os diferentes tipos de CSS?</h2>
+            <p><strong  style="color: yellow;">CSS interno</strong> - Quando o CSS é incorporado diretamente em uma única página, ele precisa ser carregado sempre que o site for atualizado, o que pode resultar em um tempo maior para que a página seja exibida. Além disso, esse método dificulta a reutilização do mesmo estilo em outras páginas, pois tudo fica concentrado em uma única fonte.</p>
+            <p>Por outro lado, a vantagem desse modelo é a facilidade de compartilhar o design completo em uma única página, o que pode ser útil para pré-visualizações rápidas. Porém, para sites maiores e mais complexos, utilizar arquivos CSS externos é mais eficiente, facilitando a manutenção, o uso consistente de estilos em várias páginas e otimizando o carregamento do site.</p>
+           <p><strong style="color: yellow;">CSS externo</strong> - O método externo pode ser o mais conveniente: tudo é feito externamente em um arquivo .css. Isso significa que você pode fazer todo o estilo em um arquivo separado e aplicar o CSS a qualquer página desejada. O estilo externo também pode melhorar o tempo de carregamento.</p>
+           <p><strong style="color: yellow;">CSS inline</strong> - O CSS inline é uma forma de aplicar estilos diretamente em elementos HTML usando o atributo style. Cada componente recebe seu próprio estilo, o que pode não ser o método mais eficiente para projetos maiores, pois exige estilizar elemento por elemento. Ainda assim, é bastante útil para fazer modificações rápidas, destacando um elemento específico ou quando não há acesso a arquivos CSS externos.</p>
+           <p>Essa abordagem permite visualizar as alterações imediatamente sem a necessidade de movimentação em arquivos separados, tornando-a prática para testes rápidos ou ajustes pontuais, mesmo que apresente limitações em termos de organização e manutenção do código a longo prazo.</p>
+           <h2>Próximo passo...</h2>
+            <p>Conheça agora o <strong><a href="soujs.html">JAVASCRIPT</a></strong> (linguagem de programação usada para dar vida e interatividade aos sites).</p>
+        </article>
+    </section>
+</body>
+</html>
